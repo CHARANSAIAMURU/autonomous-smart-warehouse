@@ -1,0 +1,72 @@
+{
+  "ai": {
+    "action": "stop and request reroute",
+    "exception": "obstacle",
+    "path": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "data": {
+    "sku1": {
+      "quantity": 4
+    }
+  },
+  "devops": [
+    {
+      "delete": 1,
+      "tenant": "warehouse"
+    },
+    {
+      "create": 2,
+      "tenant": "warehouse"
+    }
+  ],
+  "embedded": {
+    "normal_pwm": 100,
+    "obstacle_pwm": 0
+  },
+  "ml_analytics": {
+    "moving_average_forecast": 5.0,
+    "route": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  }
+}
